@@ -8,10 +8,14 @@ Skills with VS Code. VS Code performs the OAuth sign-in and stores the
 resulting authorization. The extension does not read or retain your Vertiso
 credentials.
 
-## Install from the public source repository
+## Install from the VS Code Marketplace
 
-Until the Marketplace listing is live, build the extension from its public
-source repository:
+Install Vertiso Memory from the
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Vertiso.vertiso-memory).
+
+## Build from the public source repository
+
+To build the extension yourself, use its public source repository:
 
 Build-only requirements: Node.js 24 and npm.
 
@@ -24,9 +28,8 @@ npm run package
 
 In VS Code, run **Extensions: Install from VSIX...** and select
 `build/vertiso-memory-vscode.vsix`. A locally installed VSIX does not provide
-the Marketplace's normal update path. After publication, uninstall this local
-1.0.0 build and install the Marketplace version so the Marketplace owns future
-updates.
+the Marketplace's normal update path. Uninstall a local build before you
+install the Marketplace version, so the Marketplace owns future updates.
 
 ## Connect
 
